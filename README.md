@@ -73,6 +73,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mtanzeem049-del/MD/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mtanzeem049-del/MD/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/mtanzeem049-del/MD/tree/master/2319-check-if-matrix-is-x-matrix) |
+| [2574-left-and-right-sum-differences](https://github.com/mtanzeem049-del/MD/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mtanzeem049-del/MD/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/mtanzeem049-del/MD/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/mtanzeem049-del/MD/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -258,4 +259,8 @@
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/mtanzeem049-del/MD/tree/master/0682-baseball-game) |
+## Prefix Sum
+|  |
+| ------- |
+| [2574-left-and-right-sum-differences](https://github.com/mtanzeem049-del/MD/tree/master/2574-left-and-right-sum-differences) |
 <!---LeetCode Topics End-->
