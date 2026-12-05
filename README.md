@@ -152,6 +152,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/mtanzeem049-del/MD/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/mtanzeem049-del/MD/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/mtanzeem049-del/MD/tree/master/0367-valid-perfect-square) |
+| [0374-guess-number-higher-or-lower](https://github.com/mtanzeem049-del/MD/tree/master/0374-guess-number-higher-or-lower) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/mtanzeem049-del/MD/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/mtanzeem049-del/MD/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Matrix
@@ -268,4 +269,8 @@
 |  |
 | ------- |
 | [2574-left-and-right-sum-differences](https://github.com/mtanzeem049-del/MD/tree/master/2574-left-and-right-sum-differences) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/mtanzeem049-del/MD/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
