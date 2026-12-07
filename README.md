@@ -68,6 +68,7 @@
 | [0744-find-smallest-letter-greater-than-target](https://github.com/mtanzeem049-del/MD/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/mtanzeem049-del/MD/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/mtanzeem049-del/MD/tree/master/0922-sort-array-by-parity-ii) |
+| [1051-height-checker](https://github.com/mtanzeem049-del/MD/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mtanzeem049-del/MD/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1550-three-consecutive-odds](https://github.com/mtanzeem049-del/MD/tree/master/1550-three-consecutive-odds) |
 | [1672-richest-customer-wealth](https://github.com/mtanzeem049-del/MD/tree/master/1672-richest-customer-wealth) |
@@ -106,6 +107,7 @@
 | [0389-find-the-difference](https://github.com/mtanzeem049-del/MD/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/mtanzeem049-del/MD/tree/master/0414-third-maximum-number) |
 | [0922-sort-array-by-parity-ii](https://github.com/mtanzeem049-del/MD/tree/master/0922-sort-array-by-parity-ii) |
+| [1051-height-checker](https://github.com/mtanzeem049-del/MD/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mtanzeem049-del/MD/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Hash Table
 |  |
@@ -121,6 +123,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/mtanzeem049-del/MD/tree/master/0169-majority-element) |
+| [1051-height-checker](https://github.com/mtanzeem049-del/MD/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mtanzeem049-del/MD/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## String
 |  |
@@ -273,4 +276,8 @@
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/mtanzeem049-del/MD/tree/master/0374-guess-number-higher-or-lower) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/mtanzeem049-del/MD/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
