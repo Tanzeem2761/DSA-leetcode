@@ -94,6 +94,7 @@
 | [0202-happy-number](https://github.com/mtanzeem049-del/MD/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/mtanzeem049-del/MD/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/mtanzeem049-del/MD/tree/master/0344-reverse-string) |
+| [0844-backspace-string-compare](https://github.com/mtanzeem049-del/MD/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/mtanzeem049-del/MD/tree/master/0876-middle-of-the-linked-list) |
 | [0917-reverse-only-letters](https://github.com/mtanzeem049-del/MD/tree/master/0917-reverse-only-letters) |
 | [0922-sort-array-by-parity-ii](https://github.com/mtanzeem049-del/MD/tree/master/0922-sort-array-by-parity-ii) |
@@ -131,6 +132,7 @@
 | [0058-length-of-last-word](https://github.com/mtanzeem049-del/MD/tree/master/0058-length-of-last-word) |
 | [0344-reverse-string](https://github.com/mtanzeem049-del/MD/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/mtanzeem049-del/MD/tree/master/0389-find-the-difference) |
+| [0844-backspace-string-compare](https://github.com/mtanzeem049-del/MD/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/mtanzeem049-del/MD/tree/master/0917-reverse-only-letters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mtanzeem049-del/MD/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mtanzeem049-del/MD/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -140,6 +142,7 @@
 | [0258-add-digits](https://github.com/mtanzeem049-del/MD/tree/master/0258-add-digits) |
 | [0566-reshape-the-matrix](https://github.com/mtanzeem049-del/MD/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/mtanzeem049-del/MD/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/mtanzeem049-del/MD/tree/master/0844-backspace-string-compare) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mtanzeem049-del/MD/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/mtanzeem049-del/MD/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 ## Binary Search
@@ -268,6 +271,7 @@
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/mtanzeem049-del/MD/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/mtanzeem049-del/MD/tree/master/0844-backspace-string-compare) |
 ## Prefix Sum
 |  |
 | ------- |
