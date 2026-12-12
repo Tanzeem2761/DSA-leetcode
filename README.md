@@ -270,6 +270,7 @@
 ## Stack
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/mtanzeem049-del/MD/tree/master/0232-implement-queue-using-stacks) |
 | [0682-baseball-game](https://github.com/mtanzeem049-del/MD/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/mtanzeem049-del/MD/tree/master/0844-backspace-string-compare) |
 ## Prefix Sum
@@ -284,4 +285,12 @@
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/mtanzeem049-del/MD/tree/master/1051-height-checker) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/mtanzeem049-del/MD/tree/master/0232-implement-queue-using-stacks) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/mtanzeem049-del/MD/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
