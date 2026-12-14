@@ -134,6 +134,7 @@
 | [0389-find-the-difference](https://github.com/mtanzeem049-del/MD/tree/master/0389-find-the-difference) |
 | [0844-backspace-string-compare](https://github.com/mtanzeem049-del/MD/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/mtanzeem049-del/MD/tree/master/0917-reverse-only-letters) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/mtanzeem049-del/MD/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mtanzeem049-del/MD/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/mtanzeem049-del/MD/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Simulation
@@ -273,6 +274,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/mtanzeem049-del/MD/tree/master/0232-implement-queue-using-stacks) |
 | [0682-baseball-game](https://github.com/mtanzeem049-del/MD/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/mtanzeem049-del/MD/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/mtanzeem049-del/MD/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Prefix Sum
 |  |
 | ------- |
