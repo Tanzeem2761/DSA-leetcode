@@ -14,6 +14,7 @@
 | [0509-fibonacci-number](https://github.com/mtanzeem049-del/MD/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/mtanzeem049-del/MD/tree/master/1025-divisor-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/mtanzeem049-del/MD/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/mtanzeem049-del/MD/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mtanzeem049-del/MD/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/mtanzeem049-del/MD/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/mtanzeem049-del/MD/tree/master/2413-smallest-even-multiple) |
@@ -239,6 +240,7 @@
 | [0237-delete-node-in-a-linked-list](https://github.com/mtanzeem049-del/MD/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/mtanzeem049-del/MD/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/mtanzeem049-del/MD/tree/master/0876-middle-of-the-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/mtanzeem049-del/MD/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/mtanzeem049-del/MD/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Enumeration
 |  |
